@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Desearch",
+        "description": "Enter an API key from Desearch Console. The first search checks whether the key works.",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reconfigure": {
+        "title": "Replace your Desearch key",
+        "data": {
+          "api_key": "New API key"
+        }
+      }
+    },
+    "error": {
+      "invalid_key": "Enter a nonempty API key without spaces."
+    },
+    "abort": {
+      "single_instance_allowed": "Desearch is already configured.",
+      "reconfigure_successful": "Desearch API key updated."
+    }
+  },
+  "services": {
+    "search": {
+      "name": "Search",
+      "description": "Search the web with Desearch and return ranked results with source links.",
+      "fields": {
+        "query": {"name": "Query", "description": "What to look for."},
+        "mode": {"name": "Mode", "description": "Balanced favors relevance. Fast returns sooner."},
+        "count": {"name": "Result count", "description": "Return up to 10, 15, or 20 results."},
+        "start_date": {"name": "Start date", "description": "Earliest publication date, inclusive."},
+        "end_date": {"name": "End date", "description": "Latest publication date, inclusive."},
+        "highlights": {"name": "Highlights", "description": "Include relevant passages from the results."},
+        "page_text": {"name": "Page text", "description": "Include full text when available."},
+        "summary": {"name": "Cited summary", "description": "Return a short answer with citations when available."},
+        "include_domains": {"name": "Included domains", "description": "Restrict results to these domains and their subdomains."},
+        "exclude_domains": {"name": "Excluded domains", "description": "Omit these domains and their subdomains."}
+      }
+    }
+  },
+  "exceptions": {
+    "not_configured": {"message": "Add or enable Desearch before running this action."},
+    "invalid_date_range": {"message": "The start date must be on or before the end date."},
+    "invalid_auth": {"message": "Desearch rejected the API key. Check the key in Desearch Console and replace it in the integration settings."},
+    "rate_limited": {"message": "Desearch rate limited the request. Wait and reduce how often the automation runs."},
+    "payment_required": {"message": "Check your available API credits in Desearch Console."},
+    "request_failed": {"message": "The Desearch request failed with HTTP {status}."},
+    "timeout": {"message": "The Desearch request timed out."},
+    "invalid_response": {"message": "Desearch returned an unreadable search response."},
+    "connection_failed": {"message": "Could not connect to Desearch or read its response."}
+  }
+}

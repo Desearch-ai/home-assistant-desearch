@@ -1,0 +1,42 @@
+search:
+  fields:
+    query:
+      required: true
+      selector:
+        text:
+    mode:
+      selector:
+        select:
+          options:
+            - balanced
+            - fast
+    count:
+      selector:
+        number:
+          min: 10
+          max: 20
+          step: 5
+          mode: slider
+    start_date:
+      selector:
+        date:
+    end_date:
+      selector:
+        date:
+    highlights:
+      selector:
+        boolean:
+    page_text:
+      selector:
+        boolean:
+    summary:
+      selector:
+        boolean:
+    include_domains:
+      selector:
+        text:
+          multiple: true
+    exclude_domains:
+      selector:
+        text:
+          multiple: true

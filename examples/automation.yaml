@@ -1,0 +1,30 @@
+alias: Find Home Assistant release notes
+description: Run manually to see a cited Desearch result in a notification.
+triggers: []
+conditions: []
+actions:
+  - action: desearch.search
+    data:
+      query: Home Assistant release notes
+      mode: fast
+      count: 10
+      summary: true
+      include_domains:
+        - home-assistant.io
+    response_variable: search
+  - action: persistent_notification.create
+    data:
+      title: Home Assistant release notes
+      message: |-
+        {% if search.summary is defined %}
+        {{ search.summary.text }}
+        {% for citation in search.summary.citations %}
+        - [{{ citation.index }}]({{ citation.url }})
+        {% endfor %}
+        {% endif %}
+        {% for result in search.results[:3] %}
+        - [{{ result.get('title') or result.url }}]({{ result.url }})
+        {% else %}
+        No results found.
+        {% endfor %}
+mode: single

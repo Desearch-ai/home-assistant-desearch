@@ -1,0 +1,13 @@
+{
+  "domain": "desearch",
+  "name": "Desearch",
+  "categories": ["productivity_information"],
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/Desearch-ai/home-assistant-desearch#readme",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Desearch-ai/home-assistant-desearch/issues",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
