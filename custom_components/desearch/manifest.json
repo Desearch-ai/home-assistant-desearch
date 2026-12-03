@@ -2,7 +2,7 @@
   "domain": "desearch",
   "name": "Desearch",
   "categories": ["productivity_information"],
-  "codeowners": [],
+  "codeowners": ["@Desearch-ai/core-team"],
   "config_flow": true,
   "documentation": "https://github.com/Desearch-ai/home-assistant-desearch#readme",
   "integration_type": "service",
