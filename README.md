@@ -39,7 +39,7 @@ Use `response_variable` when calling `desearch.search` in YAML. Read `results` i
 
 Each action call sends the supplied search text and options to `https://api.desearch.ai/search` over HTTPS, with your API key in the Authorization header. The integration stores the key in the Home Assistant config entry. Protect your Home Assistant configuration and backups, and keep private information out of search queries. Setup, reconfiguration and idle operation send no search requests.
 
-Desearch bills API usage per result, with a minimum of 10 billed results per search. The optional summary has no additional charge. Check your account and current rates before scheduling repeated searches. [Desearch pricing](https://www.desearch.ai/pricing)
+Desearch bills per result, with a minimum of 10 billed results when a search returns at least one result. Searches that return zero results are free. The optional summary has no additional charge. Check your account and current rates before scheduling repeated searches. [Desearch Pricing and Billing guide](https://www.desearch.ai/docs/guide/introduction/pricing-and-billing#pricing)
 
 ## Troubleshooting
 
