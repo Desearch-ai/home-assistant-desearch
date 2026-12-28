@@ -4,7 +4,7 @@ Use the `desearch.search` action in a Home Assistant script or automation to fin
 
 ## Install from a local checkout
 
-Use Home Assistant 2026.11.3 or later and an API key from [Desearch Console](https://console.desearch.ai/).
+Use Home Assistant 2026.11.3 or later and an API key from [Desearch Console](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-home-assistant-desearch).
 
 1. From the repository checkout, set `HA_CONFIG` to the Home Assistant configuration directory containing `configuration.yaml`. On Home Assistant Container, use the host directory mounted at `/config`. Run these commands for a clean install.
 
@@ -33,13 +33,13 @@ Use `response_variable` when calling `desearch.search` in YAML. Read `results` i
 | `summary` | Request a short answer with citations. Defaults to `false`. |
 | `include_domains`, `exclude_domains` | Optional lists of domains. Limits are 100 included and 1,200 excluded domains. Exclusions take precedence. |
 
-[Search API reference](https://www.desearch.ai/docs/api-reference/post-search)
+[Search API reference](https://www.desearch.ai/docs/api-reference/post-search?utm_source=github&utm_medium=referral&utm_campaign=2026-12-home-assistant-desearch)
 
 ## Data and usage
 
 Each action call sends the supplied search text and options to `https://api.desearch.ai/search` over HTTPS, with your API key in the Authorization header. The integration stores the key in the Home Assistant config entry. Protect your Home Assistant configuration and backups, and keep private information out of search queries. Setup, reconfiguration and idle operation send no search requests.
 
-Desearch bills per result, with a minimum of 10 billed results when a search returns at least one result. Searches that return zero results are free. The optional summary has no additional charge. Check your account and current rates before scheduling repeated searches. [Desearch Pricing and Billing guide](https://www.desearch.ai/docs/guide/introduction/pricing-and-billing#pricing)
+Desearch bills per result, with a minimum of 10 billed results when a search returns at least one result. Searches that return zero results are free. The optional summary has no additional charge. Check your account and current rates before scheduling repeated searches. [Desearch Pricing and Billing guide](https://www.desearch.ai/docs/guide/introduction/pricing-and-billing?utm_source=github&utm_medium=referral&utm_campaign=2026-12-home-assistant-desearch#pricing)
 
 ## Troubleshooting
 
